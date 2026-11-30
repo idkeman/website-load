@@ -1850,7 +1850,7 @@ body.hub-stats-view #statsTabView{display:block}
         return;
       }
       if(!data||!data.length){box.textContent="No website recommendations yet.";return;}
-      const sections=["🎮 Games","🎬 Movies & Misc","🔗 Proxies","My own creations!","Working Proxies","Scratch"];
+      const sections=["🎮 Games","📚 Study","🎬 Movies & Misc","🔗 Proxies","My own creations!","Working Proxies","Scratch"];
       box.innerHTML=data.map(rec=>{
         const safeUrl=esc(rec.website_url);
         const sender=rec.username&&rec.username!=="Unknown account"?rec.username:(rec.email||rec.username||"Unknown account");
